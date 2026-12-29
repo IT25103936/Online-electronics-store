@@ -1,0 +1,28 @@
+{
+  "best_model": "Gradient Boosting",
+  "results": {
+    "Ridge (baseline)": {
+      "cv_r2": 0.9912,
+      "test_r2": 0.9909,
+      "test_mae_lkr": 37300,
+      "test_rmse_lkr": 53640,
+      "test_mape_pct": 3.55
+    },
+    "Random Forest": {
+      "cv_r2": 0.9896,
+      "test_r2": 0.9898,
+      "test_mae_lkr": 39066,
+      "test_rmse_lkr": 56686,
+      "test_mape_pct": 3.54
+    },
+    "Gradient Boosting": {
+      "cv_r2": 0.9905,
+      "test_r2": 0.9909,
+      "test_mae_lkr": 36776,
+      "test_rmse_lkr": 53703,
+      "test_mape_pct": 3.27
+    }
+  },
+  "n_train": 4800,
+  "n_test": 1200
+}
