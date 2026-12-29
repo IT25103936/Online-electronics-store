@@ -1,0 +1,24 @@
+category,tier,price_lkr,source_note
+cpu,1,57000,S: Ryzen 5 7600 Rs 52k-59.5k
+cpu,2,122000,"S: i7-14700K Rs 120k-131k, 7800X3D Rs 104k-134k"
+cpu,3,175000,"S: i9-14900K Rs 146.5k-212.5k, 7950X Rs 162.5k"
+gpu,1,125500,S: RTX 4060 Rs 125.5k
+gpu,2,275000,S: RTX 4070 Super Rs 260k-299k
+gpu,3,450000,S: RTX 4080 Super Rs 379k-510k
+gpu,4,900000,E: RTX 4090 not found in my search
+ram,1,85000,S: 16GB DDR5 6000 Rs 85k-89k
+ram,2,150000,S: 32GB DDR5 6000 Rs 85k-172k (very wide)
+ram,3,349000,S: 64GB DDR5 Rs 349k-379k
+storage,1,38000,S: 990 Pro 1TB Rs 38k
+storage,2,80000,S: 990 Pro 2TB Rs 54.5k-99.5k
+storage,3,250000,E: 4TB Gen5 not found
+motherboard,1,60000,S: B650 boards Rs 49k-70k
+motherboard,2,130000,E: X670E/Z790 gaming tier
+motherboard,3,215000,S: X670E Aorus Master Rs 215k
+power,1,20000,S: 650W Bronze approx Rs 20k (2025 guide)
+power,2,38000,S: 850W Gold Rs 32k-42k
+power,3,85000,E: 1000W Titanium
+cooling,1,35000,E: air cooler + case (case Rs 17k in 2025 guide)
+cooling,2,55000,E: 240mm AIO + glass case
+cooling,3,110000,E: 360mm LCD AIO + panoramic case
+assembly,pro,7500,E: assumed service fee
